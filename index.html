@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>360° Corporate Appraisal System</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+
+    <!-- Login Section -->
+    <div id="loginSection">
+        <h2>Employee Login</h2>
+        <input type="text" id="username" placeholder="Enter your name">
+        <button onclick="login()">Login</button>
+    </div>
+
+    <!-- Dashboard Section -->
+    <div id="dashboard" class="hidden">
+        <h2>Welcome, <span id="userDisplay"></span></h2>
+
+        <div class="card">
+            <h3>Give Positive Feedback</h3>
+
+            <input type="text" id="toEmployee" placeholder="To (Employee Name)">
+            
+            <select id="category">
+                <option value="">Select Category</option>
+                <option value="Teamwork">Teamwork</option>
+                <option value="Leadership">Leadership</option>
+                <option value="Innovation">Innovation</option>
+                <option value="Dedication">Dedication</option>
+            </select>
+
+            <textarea id="comment" placeholder="Write positive feedback..."></textarea>
+
+            <button onclick="submitFeedback()">Submit</button>
+        </div>
+
+        <div class="card">
+            <h3>Leaderboard (Demo)</h3>
+            <ul id="leaderboard">
+                <li>Rahul - 12 Appreciations</li>
+                <li>Anjali - 9 Appreciations</li>
+                <li>Vikram - 7 Appreciations</li>
+            </ul>
+        </div>
+
+    </div>
+
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
