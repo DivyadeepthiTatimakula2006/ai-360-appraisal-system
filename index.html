@@ -9,10 +9,15 @@
 <div class="container">
 
     <!-- Login Section -->
-    <div id="loginSection">
+    <div id="loginSection" class="login-container">
         <h2>Employee Login</h2>
+
         <input type="text" id="username" placeholder="Enter your name">
+        <input type="password" id="password" placeholder="Enter password">
+        
         <button onclick="login()">Login</button>
+
+        <p id="error"></p>
     </div>
 
     <!-- Dashboard Section -->
@@ -45,6 +50,9 @@
                 <li>Vikram - 7 Appreciations</li>
             </ul>
         </div>
+
+        <!-- Logout Button -->
+        <button onclick="logout()">Logout</button>
 
     </div>
 

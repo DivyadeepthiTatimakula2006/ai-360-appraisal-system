@@ -1,14 +1,30 @@
 function login() {
     let username = document.getElementById("username").value;
+    let password = document.getElementById("password").value;
 
-    if (username === "") {
-        alert("Please enter your name");
+    let validUsername = "employee1";
+    let validPassword = "12345";
+
+    if (username === "" || password === "") {
+        alert("Please enter username and password");
         return;
     }
 
-    document.getElementById("loginSection").classList.add("hidden");
-    document.getElementById("dashboard").classList.remove("hidden");
-    document.getElementById("userDisplay").innerText = username;
+    if (username === validUsername && password === validPassword) {
+        alert("Login Successful!");
+
+        // Hide login section
+        document.getElementById("loginSection").classList.add("hidden");
+
+        // Show dashboard
+        document.getElementById("dashboard").classList.remove("hidden");
+
+        // Display logged in username
+        document.getElementById("userDisplay").innerText = username;
+
+    } else {
+        document.getElementById("error").innerText = "Invalid Username or Password!";
+    }
 }
 
 function submitFeedback() {
@@ -23,8 +39,29 @@ function submitFeedback() {
 
     alert("Positive feedback submitted successfully!");
 
-    // Clear form
     document.getElementById("toEmployee").value = "";
     document.getElementById("category").value = "";
     document.getElementById("comment").value = "";
+}
+
+function logout() {
+    document.getElementById("dashboard").classList.add("hidden");
+    document.getElementById("loginSection").classList.remove("hidden");
+
+    document.getElementById("username").value = "";
+    document.getElementById("password").value = "";
+}
+
+function login() {
+    let username = document.getElementById("username").value;
+    let password = document.getElementById("password").value;
+
+    if (username === "" || password === "") {
+        alert("Please enter username and password");
+        return;
+    }
+
+    document.getElementById("loginSection").classList.add("hidden");
+    document.getElementById("dashboard").classList.remove("hidden");
+    document.getElementById("userDisplay").innerText = username;
 }
